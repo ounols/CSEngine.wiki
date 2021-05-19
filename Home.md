@@ -3,7 +3,7 @@
 
 > `💡 As it is under development, it is not yet suitable for practical use.`
 
-## 💡 Programming script reference
+## 💡 Programming and Scripting Reference
 
 * [`C++ API Reference`](https://github.com/ounols/CSEngine/wiki/cpp-api)</p>
 [<img src="https://bitbucket.org/MSnack/csengine/downloads/cppapiref.png" width="30%">](https://github.com/ounols/CSEngine/wiki/cpp-api)<br/>

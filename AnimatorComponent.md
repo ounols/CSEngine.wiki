@@ -6,7 +6,7 @@
 
 ## Member Functions
 |Return|Function|Description|
-|-:|:-|:-|
+|-:|:---|:---|
 |void |Init () override|첫 생성 후 Tick() 단계 전 한번만 호출되는 함수
 |void |Tick (float elapsedTime) override|매 프레임마다 호출되는 함수
 |void |Exterminate () override|소멸 시 호출되는 함수

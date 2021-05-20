@@ -3,52 +3,52 @@
 
 ## Components
 
-* [`SComponent`](cpp-api/scomponent)
+* [`SComponent`](scomponent)
 </p>
 
-* [`Animator Component`](cpp-api/AnimatorComponent)
-* [`Joint Component`](cpp-api/JointComponent)
-* [`Camera Component`](cpp-api/CameraComponent)
-* [`Custom Component`](cpp-api/CustomComponent)
-* [`Drawable Mesh Component`](cpp-api/DrawableStaticMeshComponent)
-* [`Light Component`](cpp-api/LightComponent)
-* [`Render Component`](cpp-api/RenderComponent)
-* [`Transform Component`](cpp-api/TransformComponent)
+* [`Animator Component`](AnimatorComponent)
+* [`Joint Component`](JointComponent)
+* [`Camera Component`](CameraComponent)
+* [`Custom Component`](CustomComponent)
+* [`Drawable Mesh Component`](DrawableStaticMeshComponent)
+* [`Light Component`](LightComponent)
+* [`Render Component`](RenderComponent)
+* [`Transform Component`](TransformComponent)
 
 ## Managers
 
-* [`Engine Core`](cpp-api/EngineCore)
+* [`Engine Core`](EngineCore)
 </p>
 
-* [`Core Base`](cpp-api/CoreBase)
-	* [`Camera Mgr`](cpp-api/CameraMgr) 
-	* [`GameObject Mgr`](cpp-api/SGameobjectMgr)
-	* [`Light Mgr`](cpp-api/LightMgr)
-	* [`Memory Mgr`](cpp-api/MemoryMgr)
-	* [`Scene Mgr`](cpp-api/SceneMgr)
-	* [`Script Mgr`](cpp-api/ScriptMgr)
-* [`Render Core Base`](cpp-api/RenderCoreBase)
-	* [`OGL Mgr`](cpp-api/OGLMgr) 
-	* [`Render Mgr`](cpp-api/RenderMgr)
+* [`Core Base`](CoreBase)
+	* [`Camera Mgr`](CameraMgr) 
+	* [`GameObject Mgr`](SGameobjectMgr)
+	* [`Light Mgr`](LightMgr)
+	* [`Memory Mgr`](MemoryMgr)
+	* [`Scene Mgr`](SceneMgr)
+	* [`Script Mgr`](ScriptMgr)
+* [`Render Core Base`](RenderCoreBase)
+	* [`OGL Mgr`](OGLMgr) 
+	* [`Render Mgr`](RenderMgr)
 </p>
 
-* [`Asset Mgr`](cpp-api/AssetMgr)
-* [`Enviroment Mgr`](cpp-api/SEnviromentMgr)
-* [`Clone Factory`](cpp-api/SCloneFactory)
+* [`Asset Mgr`](AssetMgr)
+* [`Enviroment Mgr`](SEnviromentMgr)
+* [`Clone Factory`](SCloneFactory)
 
 ## Objects
 
-* [`SObject`](cpp-api/SObject)
-* [`SGameObject`](cpp-api/SGameobject)
-* [`SPrefab`](cpp-api/SPrefab)
-* [`SResource`](cpp-api/SResource)
-* [`SScene`](cpp-api/SScene)
-* [`SScriptObject`](cpp-api/SScriptObject)
+* [`SObject`](SObject)
+* [`SGameObject`](SGameobject)
+* [`SPrefab`](SPrefab)
+* [`SResource`](SResource)
+* [`SScene`](SScene)
+* [`SScriptObject`](SScriptObject)
 
 ## Resources
 
-* [`Material`](cpp-api/SMaterial)
-* [`Texture`](cpp-api/STexture)
-* [`Mesh Surface`](cpp-api/MeshSurface)
-* [`GL Program Handle`](cpp-api/GLProgramHandle)
-* [`Animation`](cpp-api/Animation)
+* [`Material`](SMaterial)
+* [`Texture`](STexture)
+* [`Mesh Surface`](MeshSurface)
+* [`GL Program Handle`](GLProgramHandle)
+* [`Animation`](Animation)

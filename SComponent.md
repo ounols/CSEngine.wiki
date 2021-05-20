@@ -6,7 +6,7 @@
 
 ## Member Functions
 |Return|Function|Description|
-|-:|:-|:-|
+|-:|:----|:----|
 ||SComponent (std::string classType)|생성자
 ||SComponent (const SComponent& src)|생성자
 |virtual void |Start () override|컴포넌트 생성 후 Tick() 함수 호출 전 단계에서 한번만 호출
